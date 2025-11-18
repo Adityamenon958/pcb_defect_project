@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model weights (large files - typically excluded from git)
+*.pt
+*.pth
+models/*/weights/*.pt
+
+# Cache files
+*.cache
+data/labels/*.cache
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# YOLO specific - training runs (can be regenerated)
+runs/
+runs_pcb/
+
+# Data files (large - exclude training data, keep structure if needed)
+data/images/
+data/annotations/
+data/labels/
+# Keep data.yaml (config file)
+!data.yaml
+
+# Test videos (large files)
+test_videos/
